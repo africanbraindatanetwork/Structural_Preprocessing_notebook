@@ -14,6 +14,8 @@ __pycache__/
 # Jupyter Notebook
 .ipynb_checkpoints/
 *.ipynb_checkpoints
+*.nii
+*.nii.gz
 
 # Distribution / packaging
 build/
